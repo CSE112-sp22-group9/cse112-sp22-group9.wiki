@@ -2,7 +2,7 @@
 
 [Bullet Journal](https://cse110-sp21-group12.github.io/cse110-sp21-group12/)
 
-[Team Page](admin/team.md)
+[Team Page (First Authors)](admin/team.md)
 
 ### Documentation Site
 our jsDocs are hosted [here](https://dustinlin.github.io/110Group12JsDocs/index.html)
